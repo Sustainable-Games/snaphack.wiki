@@ -1,0 +1,1 @@
+The [roguelike](https://www.roguebasin.com/index.php/Berlin_Interpretation) computer game _Hack_ was created largely by Jay Fenlason, a junior at Lincoln-Sudbury Regional High School as a semester project in the computer science class taught by Brian Harvey. Brian would later be one of the co-creators of the programming language [_Snap!_](https://snap.berkeley.edu/).
